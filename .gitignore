@@ -1,0 +1,8 @@
+# Ignore the entire data directory
+data/
+
+# Backup: Ignore these large extensions everywhere
+*.h5
+*.tif
+*.xml
+*.json
